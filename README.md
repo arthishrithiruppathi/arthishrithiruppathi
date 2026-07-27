@@ -1,16 +1,29 @@
-## Hi there 👋
+Hi, I'm ArthiShri 👋
+👋 Welcome to My Profile!
 
-<!--
-**arthishrithiruppathi/arthishrithiruppathi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Data Analyst enthusiast with a strong interest in turning raw data into clear, actionable insights. I started out learning Python and SQL fundamentals, and since then I've been building skills across data cleaning, visualization, and dashboarding to tell better stories with data.
 
-Here are some ideas to get you started:
+📚 Languages & Core Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Show Image Show Image Show Image Show Image Show Image
+
+📊 Data & Visualization
+
+Show Image Show Image Show Image Show Image
+
+🛠️ Tools
+
+Show Image Show Image Show Image
+
+🎓 Certifications
+Microsoft Power BI Data Analyst Associate — ICT Academy
+MongoDB & Infosys Springboard Database Certifications
+📈 GitHub Stats
+
+Show Image
+
+Show Image
+
+📱 Connect with Me
+
+Show Image Show Image
