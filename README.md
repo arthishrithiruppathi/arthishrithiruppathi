@@ -35,11 +35,6 @@ I'm a Data Analyst with hands-on experience in SQL, Python, and Power BI, focuse
 - Microsoft Power BI Data Analyst Associate — ICT Academy × Microsoft
 - Database Management Systems — Infosys Springboard
 
-### 📈 GitHub Stats
-
-![Your GitHub Stats](https://github-readme-stats.vercel.app/api?username=arthishrithiruppathi&show_icons=true&theme=radical)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=arthishrithiruppathi&layout=compact&theme=radical)
 
 ### 📱 Connect with Me
 
