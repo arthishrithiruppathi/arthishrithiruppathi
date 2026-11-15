@@ -40,4 +40,3 @@ I'm a Data Analyst with hands-on experience in SQL, Python, and Power BI, focuse
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/arthishri-thiruppathi)
 [![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arthishrithiruppathi@gmail.com)
-[![Portfolio](https://arthishrithiruppathi.github.io)
